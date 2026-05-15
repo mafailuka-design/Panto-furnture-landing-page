@@ -231,14 +231,26 @@
   .right-115 {
     right: calc(var(--spacing) * 115);
   }
+  .bottom-1 {
+    bottom: calc(var(--spacing) * 1);
+  }
   .bottom-3 {
     bottom: calc(var(--spacing) * 3);
+  }
+  .bottom-5 {
+    bottom: calc(var(--spacing) * 5);
   }
   .bottom-10 {
     bottom: calc(var(--spacing) * 10);
   }
+  .bottom-15 {
+    bottom: calc(var(--spacing) * 15);
+  }
   .bottom-16 {
     bottom: calc(var(--spacing) * 16);
+  }
+  .bottom-25 {
+    bottom: calc(var(--spacing) * 25);
   }
   .bottom-40 {
     bottom: calc(var(--spacing) * 40);
@@ -342,17 +354,53 @@
   .w-6 {
     width: calc(var(--spacing) * 6);
   }
+  .w-\[\%\] {
+    width: %;
+  }
+  .w-\[9\%\] {
+    width: 9%;
+  }
   .w-\[35\%\] {
     width: 35%;
   }
+  .w-\[40\%\] {
+    width: 40%;
+  }
+  .w-\[45\%\] {
+    width: 45%;
+  }
+  .w-\[53\%\] {
+    width: 53%;
+  }
+  .w-\[55\%\] {
+    width: 55%;
+  }
   .w-\[65\%\] {
     width: 65%;
+  }
+  .w-\[70\%\] {
+    width: 70%;
+  }
+  .w-\[74\%\] {
+    width: 74%;
+  }
+  .w-\[75\%\] {
+    width: 75%;
+  }
+  .w-\[79\%\] {
+    width: 79%;
   }
   .w-\[80\%\] {
     width: 80%;
   }
   .w-\[85\%\] {
     width: 85%;
+  }
+  .w-\[90\%\] {
+    width: 90%;
+  }
+  .w-\[95\%\] {
+    width: 95%;
   }
   .w-fit {
     width: fit-content;
@@ -708,9 +756,64 @@
       line-height: var(--tw-leading, var(--text-base--line-height));
     }
   }
+  .md\:-top-10 {
+    @media (width >= 48rem) {
+      top: calc(var(--spacing) * -10);
+    }
+  }
+  .md\:-top-15 {
+    @media (width >= 48rem) {
+      top: calc(var(--spacing) * -15);
+    }
+  }
+  .md\:-top-25 {
+    @media (width >= 48rem) {
+      top: calc(var(--spacing) * -25);
+    }
+  }
+  .md\:top-2 {
+    @media (width >= 48rem) {
+      top: calc(var(--spacing) * 2);
+    }
+  }
+  .md\:top-10 {
+    @media (width >= 48rem) {
+      top: calc(var(--spacing) * 10);
+    }
+  }
+  .md\:top-20 {
+    @media (width >= 48rem) {
+      top: calc(var(--spacing) * 20);
+    }
+  }
   .md\:top-30 {
     @media (width >= 48rem) {
       top: calc(var(--spacing) * 30);
+    }
+  }
+  .md\:top-40 {
+    @media (width >= 48rem) {
+      top: calc(var(--spacing) * 40);
+    }
+  }
+  .md\:top-60 {
+    @media (width >= 48rem) {
+      top: calc(var(--spacing) * 60);
+    }
+  }
+  .md\:top-90 {
+    @media (width >= 48rem) {
+      top: calc(var(--spacing) * 90);
+    }
+  }
+  .md\:top-100 {
+    @media (width >= 48rem) {
+      top: calc(var(--spacing) * 100);
+    }
+  }
+  .md\:right-20 {
+    @media (width >= 48rem) {
+      right: calc(var(--spacing) * 20);
     }
   }
   .md\:right-40 {
@@ -718,14 +821,99 @@
       right: calc(var(--spacing) * 40);
     }
   }
+  .md\:right-90 {
+    @media (width >= 48rem) {
+      right: calc(var(--spacing) * 90);
+    }
+  }
+  .md\:right-100 {
+    @media (width >= 48rem) {
+      right: calc(var(--spacing) * 100);
+    }
+  }
+  .md\:right-110 {
+    @media (width >= 48rem) {
+      right: calc(var(--spacing) * 110);
+    }
+  }
+  .md\:right-115 {
+    @media (width >= 48rem) {
+      right: calc(var(--spacing) * 115);
+    }
+  }
+  .md\:right-120 {
+    @media (width >= 48rem) {
+      right: calc(var(--spacing) * 120);
+    }
+  }
+  .md\:bottom-1 {
+    @media (width >= 48rem) {
+      bottom: calc(var(--spacing) * 1);
+    }
+  }
+  .md\:bottom-8 {
+    @media (width >= 48rem) {
+      bottom: calc(var(--spacing) * 8);
+    }
+  }
+  .md\:bottom-10 {
+    @media (width >= 48rem) {
+      bottom: calc(var(--spacing) * 10);
+    }
+  }
+  .md\:bottom-15 {
+    @media (width >= 48rem) {
+      bottom: calc(var(--spacing) * 15);
+    }
+  }
   .md\:bottom-16 {
     @media (width >= 48rem) {
       bottom: calc(var(--spacing) * 16);
     }
   }
+  .md\:bottom-60 {
+    @media (width >= 48rem) {
+      bottom: calc(var(--spacing) * 60);
+    }
+  }
+  .md\:bottom-62 {
+    @media (width >= 48rem) {
+      bottom: calc(var(--spacing) * 62);
+    }
+  }
+  .md\:bottom-65 {
+    @media (width >= 48rem) {
+      bottom: calc(var(--spacing) * 65);
+    }
+  }
+  .md\:bottom-67 {
+    @media (width >= 48rem) {
+      bottom: calc(var(--spacing) * 67);
+    }
+  }
+  .md\:bottom-68 {
+    @media (width >= 48rem) {
+      bottom: calc(var(--spacing) * 68);
+    }
+  }
   .md\:bottom-70 {
     @media (width >= 48rem) {
       bottom: calc(var(--spacing) * 70);
+    }
+  }
+  .md\:left-0 {
+    @media (width >= 48rem) {
+      left: calc(var(--spacing) * 0);
+    }
+  }
+  .md\:left-30 {
+    @media (width >= 48rem) {
+      left: calc(var(--spacing) * 30);
+    }
+  }
+  .md\:left-35 {
+    @media (width >= 48rem) {
+      left: calc(var(--spacing) * 35);
     }
   }
   .md\:left-40 {
